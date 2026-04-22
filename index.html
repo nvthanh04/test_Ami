@@ -1,0 +1,1204 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Ami&M - Đồng hành khởi thịnh vượng! Hệ sinh thái đa ngành phát triển nhanh và bền vững." />
+  <title>Trang Chủ - Ami&amp;M</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@700;900&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- =============================================
+     NAVIGATION
+     ============================================= -->
+  <nav class="ami-nav" id="mainNav" aria-label="Điều hướng chính">
+    <a href="#" class="nav-logo" aria-label="Ami&M Trang chủ">
+      <svg width="110" height="42" viewBox="0 -5 110 42" fill="none" xmlns="http://www.w3.org/2000/svg" role="img"
+        aria-label="Ami&M logo">
+        <circle cx="26" cy="7" r="2.2" fill="#4CAF50" />
+        <circle cx="35" cy="5" r="2.5" fill="#00BCD4" />
+        <circle cx="44" cy="4" r="2.8" fill="#3b5cf5" />
+        <circle cx="52" cy="4.5" r="3" fill="#9C27B0" />
+        <circle cx="61" cy="5.5" r="3.5" fill="#E91E8C" />
+        <circle cx="70" cy="3" r="4.5" fill="#e8193c" />
+        <text x="8" y="36" font-family="Montserrat,sans-serif" font-weight="800" font-size="20" fill="white"
+          letter-spacing="-1">Ami<tspan fill="#E91E8C">&amp;</tspan>M</text>
+      </svg>
+    </a>
+
+    <div class="nav-right">
+      <div class="lang-pill" role="group" aria-label="Ngôn ngữ">
+        <button class="lang-btn active" id="btnVie" aria-pressed="true">VIE</button>
+        <button class="lang-btn" id="btnEng" aria-pressed="false">ENG</button>
+      </div>
+      <button class="menu-btn" id="menuOpenBtn" aria-haspopup="true" aria-expanded="false" aria-controls="menuOverlay">
+        <span class="menu-txt">MENU</span>
+        <span class="hamburger" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MENU OVERLAY -->
+  <div class="menu-overlay" id="menuOverlay" role="dialog" aria-label="Menu điều hướng" aria-modal="true">
+    <div class="menu-top">
+      <a href="#" class="nav-logo" aria-label="Ami&M">
+        <svg width="110" height="42" viewBox="0 -5 110 42" fill="none">
+          <circle cx="26" cy="7" r="2.2" fill="#4CAF50" />
+          <circle cx="35" cy="5" r="2.5" fill="#00BCD4" />
+          <circle cx="44" cy="4" r="2.8" fill="#3b5cf5" />
+          <circle cx="52" cy="4.5" r="3" fill="#9C27B0" />
+          <circle cx="61" cy="5.5" r="3.5" fill="#E91E8C" />
+          <circle cx="70" cy="3" r="4.5" fill="#e8193c" /><text x="8" y="36" font-family="Montserrat,sans-serif"
+            font-weight="800" font-size="20" fill="white" letter-spacing="-1">Ami<tspan fill="#E91E8C">&amp;</tspan>M</text>
+        </svg>
+      </a>
+      <button class="menu-close" id="menuCloseBtn" aria-label="Đóng menu">
+        <i class="fas fa-times"></i>
+      </button>
+    </div>
+
+    <nav class="menu-nav-list">
+      <div class="menu-label">MENU</div> 
+      <a href="#" class="menu-nav-link">
+        <span class="menu-num">01/</span>Giới thiệu
+      </a>
+      <a href="#" class="menu-nav-link">
+        <span class="menu-num">02/</span>Từ điển Ami&M
+      </a>
+      <a href="#" class="menu-nav-link">
+        <span class="menu-num">03/</span>Tin tức
+      </a>
+      <a href="#" class="menu-nav-link">
+        <span class="menu-num">04/</span>Tuyển dụng
+      </a>
+    </nav>
+
+    <div class="menu-footer">
+      <div class="menu-info">
+        <p><i class="fas fa-map-marker-alt"></i> Địa chỉ: Số 14 phố Đỗ Hành, phường Nguyễn Du, quận Hai Bà Trưng, thành phố Hà Nội</p>
+        <p><i class="fas fa-phone-alt"></i> Liên hệ hotline: (+84) 243 201 2889</p>
+        <p><i class="fas fa-envelope"></i> Email: info@amigroup.com.vn</p>
+        
+        <div class="menu-lang">
+          <span class="active">VIE</span> <span>ENG</span>
+        </div>
+      </div>
+    </div>
+
+    <a href="#contact" class="menu-contact-circle">
+        <i class="fas fa-arrow-up"></i>
+        <span>Kết Nối Với Ami&M</span>
+    </a>
+  </div>
+
+  <main>
+
+    <!-- =============================================
+     SECTION 1 — HERO
+     ============================================= -->
+    <section class="hero" id="hero" aria-label="Hero">
+      <div class="hero-photo" id="heroBg" role="img" aria-label="Đội ngũ Ami&M"></div>
+      <div class="hero-circle-red" aria-hidden="true"></div>
+      <div class="hero-wave" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <h1 class="hero-slogan" id="heroSlogan">
+          ĐỒNG HÀNH<br>KHỞI THỊNH VƯỢNG!
+        </h1>
+      </div>
+
+      <div class="hero-scroll" id="heroScroll" role="button" tabindex="0" aria-label="Cuộn xuống">
+        <i class="fas fa-chevron-down"></i>
+      </div>
+    </section>
+
+    <!-- =============================================
+     SECTION 2 — ABOUT (navy background)
+     ============================================= -->
+    <section class="about-section" id="about">
+      <div class="about-blob-red"></div>
+      <div class="about-blob-green"></div>
+      
+      <div class="container-about">
+        <div class="about-content">
+          <div class="about-label">CÔNG TY CỔ PHẦN TẬP ĐOÀN AMI&M VIỆT NAM</div>
+          <h2 class="about-title">KHỞI NGUỒN TỪ<br>TÌNH BẰNG HỮU</h2>
+          
+          <div class="about-body">
+            <p>Bắt đầu từ năm 2005 – thời điểm những người bạn cùng chung chí hướng chia sẻ những ý tưởng đầu tiên về AMITICAS, cùng nhau nỗ lực không ngừng nghỉ để đến 9.9.2019, Ami&M chính thức đi vào hoạt động.</p>
+            <p>Tại Ami&M, chúng tôi được sống và làm việc hết mình! Được gắn bó và kết nối cùng những người bằng hữu mà chúng tôi gọi là ANH EM – AM...</p>
+          </div>
+          
+          <a href="#vision" class="btn-journey">
+            HÀNH TRÌNH CỦA AMI&M <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="about-waves-container">
+        <svg class="about-wave-svg" viewBox="0 0 1440 320" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="wave-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#2196f3" />   <stop offset="50%" stop-color="#9c27b0" />  <stop offset="100%" stop-color="#e8193c" /> </linearGradient>
+          </defs>
+
+          <path class="wave-back" d="M0,160L48,176C96,192,192,224,288,218.7C384,213,480,171,576,165.3C672,160,768,192,864,197.3C960,203,1056,181,1152,154.7C1248,128,1344,96,1392,80L1440,64L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+          
+          <path class="wave-front" fill="url(#wave-gradient)" d="M0,224L48,213.3C96,203,192,181,288,181.3C384,181,480,203,576,213.3C672,224,768,224,864,208C960,192,1056,160,1152,165.3C1248,171,1344,213,1392,234.7L1440,256L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- =============================================
+     SECTION 3 — VISION (white + world map)
+     ============================================= -->
+    <section class="vision-section" id="vision" aria-label="Tầm nhìn Ami&M">
+      <div class="container">
+        <div class="reveal d1">
+          <p class="vision-label">TẦM NHÌN</p>
+          <p class="vision-text">
+            Ami&amp;M xây dựng <span class="grad">hệ sinh thái đa ngành phát triển nhanh và bền vững</span> trên hành
+            trình kiến tạo sự thịnh vượng đích thực!
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================
+     SECTION 4 — MISSION
+     ============================================= -->
+    <section class="mission-section" id="mission" aria-label="Sứ mệnh Ami&M">
+      <div class="container-mission">
+        <div class="mission-card reveal">
+          <p class="mission-label">SỨ MỆNH</p>
+          <h2 class="mission-title">
+            Mang lại cuộc sống tốt đẹp hơn<br>
+            cho những người đồng hành</span>
+          </h2>
+
+          <div class="row g-4 align-items-stretch">
+            <!-- List -->
+            <div class="col-lg-5">
+              <div class="mission-list" id="missionList">
+                <div class="mission-item active" data-index="0"
+                  data-img="image/anh12.png">
+                  <div class="mission-num">01/04</div>
+                  <div class="mission-icon-wrap" aria-hidden="true">
+                    <div class="mission-icon-svg"><i class="fas fa-hands-helping"></i></div>
+                  </div>
+                  <div class="mission-item-content">
+                    <p class="mission-item-title">VỚI CÁN BỘ NHÂN VIÊN</p>
+                    <p class="mission-item-desc">Cảm thấy gắn kết, được trân trọng, được tạo cơ hội để khai phá, phát
+                      triển, khẳng định giá trị bản thân.</p>
+                  </div>
+                </div>
+                <div class="mission-item" data-index="1"
+                  data-img="anh13.png">
+                  <div class="mission-num">02/04</div>
+                  <div class="mission-icon-wrap" aria-hidden="true">
+                    <div class="mission-icon-svg"><i class="fas fa-users"></i></div>
+                  </div>
+                  <div class="mission-item-content">
+                    <p class="mission-item-title">VỚI KHÁCH HÀNG</p>
+                    <p class="mission-item-desc">Cung cấp các sản phẩm – dịch vụ theo tiêu chuẩn quốc tế, mang đến cho
+                      khách hàng những trải nghiệm tốt nhất.</p>
+                  </div>
+                </div>
+                <div class="mission-item" data-index="2"
+                  data-img="image/anh14.png">
+                  <div class="mission-num">03/04</div>
+                  <div class="mission-icon-wrap" aria-hidden="true">
+                    <div class="mission-icon-svg"><i class="fas fa-handshake"></i></div>
+                  </div>
+                  <div class="mission-item-content">
+                    <p class="mission-item-title">VỚI ĐỐI TÁC</p>
+                    <p class="mission-item-desc">Tin tưởng và muốn hợp tác dài lâu trên nền tảng của sự phát triển bền
+                      vững và hướng tới những giá trị tốt đẹp.</p>
+                  </div>
+                </div>
+                <div class="mission-item" data-index="3"
+                  data-img="image/anh15.png">
+                  <div class="mission-num">04/04</div>
+                  <div class="mission-icon-wrap" aria-hidden="true">
+                    <div class="mission-icon-svg"><i class="fas fa-globe-asia"></i></div>
+                  </div>
+                  <div class="mission-item-content">
+                    <p class="mission-item-title">VỚI CỘNG ĐỒNG</p>
+                    <p class="mission-item-desc">Hài hòa lợi ích doanh nghiệp với lợi ích xã hội, đóng góp tích cực cho
+                      các hoạt động hướng về cộng đồng.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-7">
+              <div class="mission-photo">
+                <img id="missionImg" src="image/anh12.png"
+                  alt="Ami&M - Mang lại cuộc sống tốt đẹp hơn" loading="lazy"
+                  onerror="this.parentElement.style.background='linear-gradient(135deg,#1a1464,#3b5cf5)';this.style.display='none';" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================
+     SECTION 5 — ECOSYSTEM / LĨNH VỰC ĐẦU TƯ
+     ============================================= -->
+    <section class="eco-section" id="ecosystem" aria-label="Hệ sinh thái Ami&M">
+      <div class="eco-ellipse-bg">
+        <div class="eco-ellipse-img"></div>
+      </div>
+
+      <div class="eco-nodes-wrap">
+
+        <button class="eco-node en-1 active">
+          <div class="eco-node-logo">
+            <svg viewBox="4 -5 86 47" fill="none" style="width: 50px; height: auto;">
+              <circle cx="26" cy="7" r="2.2" fill="#4CAF50" />
+              <circle cx="35" cy="5" r="2.5" fill="#00BCD4" />
+              <circle cx="44" cy="4" r="2.8" fill="#3b5cf5" />
+              <circle cx="52" cy="4.5" r="3" fill="#9C27B0" />
+              <circle cx="61" cy="5.5" r="3.5" fill="#E91E8C" />
+              <circle cx="70" cy="3" r="4.5" fill="#e8193c" />
+              <text x="5" y="36" font-family="Montserrat,sans-serif" font-weight="900" font-size="22"
+                fill="currentColor" letter-spacing="-1">Ami<tspan fill="#e8193c">&amp;</tspan>M</text>
+            </svg>
+          </div>
+          <span>Training</span>
+        </button>
+
+        <button class="eco-node en-2">
+          <div class="eco-node-logo">
+            <svg viewBox="4 -5 86 47" fill="none" style="width: 50px; height: auto;">
+              <circle cx="26" cy="7" r="2.2" fill="#4CAF50" />
+              <circle cx="35" cy="5" r="2.5" fill="#00BCD4" />
+              <circle cx="44" cy="4" r="2.8" fill="#3b5cf5" />
+              <circle cx="52" cy="4.5" r="3" fill="#9C27B0" />
+              <circle cx="61" cy="5.5" r="3.5" fill="#E91E8C" />
+              <circle cx="70" cy="3" r="4.5" fill="#e8193c" />
+              <text x="5" y="36" font-family="Montserrat,sans-serif" font-weight="900" font-size="22"
+                fill="currentColor" letter-spacing="-1">Ami<tspan fill="#e8193c">&amp;</tspan>M</text>
+            </svg>
+          </div>
+          <span>Wealth<br>Management</span>
+        </button>
+
+        <button class="eco-node en-3">
+          <div class="eco-node-logo">
+            <svg viewBox="4 -5 86 47" fill="none" style="width: 50px; height: auto;">
+              <circle cx="26" cy="7" r="2.2" fill="#4CAF50" />
+              <circle cx="35" cy="5" r="2.5" fill="#00BCD4" />
+              <circle cx="44" cy="4" r="2.8" fill="#3b5cf5" />
+              <circle cx="52" cy="4.5" r="3" fill="#9C27B0" />
+              <circle cx="61" cy="5.5" r="3.5" fill="#E91E8C" />
+              <circle cx="70" cy="3" r="4.5" fill="#e8193c" />
+              <text x="5" y="36" font-family="Montserrat,sans-serif" font-weight="900" font-size="22"
+                fill="currentColor" letter-spacing="-1">Ami<tspan fill="#e8193c">&amp;</tspan>M</text>
+            </svg>
+          </div>
+          <span>Training</span>
+        </button>
+
+        <button class="eco-node en-4">
+          <div class="eco-node-logo">
+            <svg viewBox="4 -5 86 47" fill="none" style="width: 50px; height: auto;">
+              <circle cx="26" cy="7" r="2.2" fill="#4CAF50" />
+              <circle cx="35" cy="5" r="2.5" fill="#00BCD4" />
+              <circle cx="44" cy="4" r="2.8" fill="#3b5cf5" />
+              <circle cx="52" cy="4.5" r="3" fill="#9C27B0" />
+              <circle cx="61" cy="5.5" r="3.5" fill="#E91E8C" />
+              <circle cx="70" cy="3" r="4.5" fill="#e8193c" />
+              <text x="5" y="36" font-family="Montserrat,sans-serif" font-weight="900" font-size="22"
+                fill="currentColor" letter-spacing="-1">Ami<tspan fill="#e8193c">&amp;</tspan>M</text>
+            </svg>
+          </div>
+          <span>Hospitality</span>
+        </button>
+
+        <button class="eco-node en-5">
+          <div class="eco-node-logo">
+            <svg viewBox="4 -5 86 47" fill="none" style="width: 50px; height: auto;">
+              <circle cx="26" cy="7" r="2.2" fill="#4CAF50" />
+              <circle cx="35" cy="5" r="2.5" fill="#00BCD4" />
+              <circle cx="44" cy="4" r="2.8" fill="#3b5cf5" />
+              <circle cx="52" cy="4.5" r="3" fill="#9C27B0" />
+              <circle cx="61" cy="5.5" r="3.5" fill="#E91E8C" />
+              <circle cx="70" cy="3" r="4.5" fill="#e8193c" />
+              <text x="5" y="36" font-family="Montserrat,sans-serif" font-weight="900" font-size="22"
+                fill="currentColor" letter-spacing="-1">Ami<tspan fill="#e8193c">&amp;</tspan>M</text>
+            </svg>
+          </div>
+          <span>Consulting</span>
+        </button>
+      </div>
+
+      <div class="container h-100 position-relative" style="z-index: 10;">
+        <div class="row h-100 align-items-center">
+          <div class="col-lg-5 eco-left-col reveal-left">
+            <div class="eco-label-new">LĨNH VỰC ĐẦU TƯ</div>
+            <h2 class="eco-title-new">
+              Ami&amp;M là đối tác tư vấn - đầu tư bền vững, phát triển dịch vụ cao cấp và nâng tầm giáo dục trải
+              nghiệm.
+            </h2>
+            <p class="eco-body-new">
+              Với hệ sinh thái tối ưu, Ami&amp;M truyền cảm hứng xây dựng sự thịnh vượng đích thực cho những Người đồng
+              hành và tạo lập di sản xứng tầm cho thế hệ tương lai.
+            </p>
+            <div class="eco-left-img">
+              <img src="https://amigroup.com.vn/wp-content/uploads/2024/07/section-linh-vuc-dau-tu-deco-2.webp"
+                alt="Ami&M Team" loading="lazy">
+            </div>
+          </div>
+          <div class="col-lg-7 h-100 d-flex flex-column justify-content-center align-items-center"
+            style="padding-left: 10%;">
+            <div class="eco-right-content gap-2" id="ecoRightContent"
+              style="opacity: 1; transition: opacity 0.4s ease;">
+              <div class="eco-logo-large">
+                <svg viewBox="0 -5 110 47" fill="none" style="width: 180px; height: auto; margin-bottom: 8px;">
+                  <circle class="eco-dot-clickable" data-index="0" cx="26" cy="7" r="2.2" fill="#4CAF50" />
+                  <circle class="eco-dot-clickable" data-index="1" cx="35" cy="5" r="2.5" fill="#00BCD4" />
+                  <circle class="eco-dot-clickable" data-index="2" cx="44" cy="4" r="2.8" fill="#3b5cf5" />
+                  <circle class="eco-dot-clickable" data-index="3" cx="52" cy="4.5" r="3" fill="#9C27B0" />
+                  <circle class="eco-dot-clickable" data-index="4" cx="61" cy="5.5" r="3.5" fill="#E91E8C" />
+                  <circle class="eco-dot-clickable" data-index="5" cx="70" cy="3" r="4.5" fill="#e8193c" />
+                  <text x="8" y="36" font-family="Montserrat,sans-serif" font-weight="900" font-size="24" fill="#fff"
+                    letter-spacing="-1">Ami<tspan fill="#e8193c" font-size="20">&amp;</tspan>M</text>
+                </svg>
+                <span class="eco-logo-subtext" id="ecoSubtext"
+                  style="font-size: 22px; margin-top: -5px;">Training</span>
+              </div>
+              <div class="eco-right-label" id="ecoLabel" style="margin-top: 15px;">NÂNG TẦM GIÁO DỤC</div>
+              <h3 class="eco-right-title" id="ecoTitle" style="font-size: 22px; text-transform: uppercase;">TIẾN TỚI MỘT
+                HỆ SINH THÁI<br>GIÁO DỤC TRẢI NGHIỆM ĐỈNH CAO.</h3>
+              <a href="#" class="btn-eco">Tìm hiểu thêm <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================
+     SECTION 6 — STATS COUNTER (PINNED SCROLL)
+     ============================================= -->
+    <section class="stats-section" id="stats" aria-label="Dấu ấn Ami&M">
+      <div class="stats-pinned-container">
+        <div class="container">
+          <div class="row g-5 align-items-center">
+            <div class="col-lg-6">
+              <p class="stat-label-blue">TỪNG BƯỚC PHÁT TRIỂN</p>
+              <h2 class="stat-main-title">
+                Dấu ấn Ami&amp;M
+              </h2>
+              <p class="stat-desc-text">
+                Phía sau những con số là hành trình nỗ lực không ngừng của đội ngũ những Người đồng hành cùng
+                chung giá
+                trị, sát cánh bên nhau, tin tưởng nhau, và từng ngày phấn đấu cho mục tiêu chung.
+              </p>
+            </div>
+
+            <div class="col-lg-6">
+              <div class="stats-list" id="statsList">
+
+                <div class="stat-row-item active" data-index="0">
+                  <div class="image-container">
+                    <img src="https://amigroup.com.vn/wp-content/uploads/2024/07/section-dau-an-item-1.svg"
+                      alt="Stat Icon" style="width: 92px; height: 81px; object-fit: contain;">
+                  </div>
+                  <div class="stat-info">
+                    <div class="stat-val-huge">
+                      <span class="image-icon">686 tỷ</span>
+                    </div>
+                    <div class="stat-info-lbl">Tổng tài sản và Vốn chủ sở hữu</div>
+                  </div>
+                </div>
+
+                <div class="stat-row-item" data-index="1">
+                  <div class="image-container">
+                    <img src="https://amigroup.com.vn/wp-content/uploads/2024/07/section-dau-an-item-2.svg"
+                      alt="Stat Icon" style="width: 92px; height: 81px; object-fit: contain;">
+                  </div>
+                  <div class="stat-info">
+                    <div class="stat-val-huge">
+                      <span class="image-icon">68+</span>
+                    </div>
+                    <div class="stat-info-lbl">Sự kiện văn hoá và phát triển đội ngũ</div>
+                  </div>
+                </div>
+
+                <div class="stat-row-item" data-index="2">
+                  <div class="image-container">
+                    <img src="https://amigroup.com.vn/wp-content/uploads/2024/07/section-dau-an-item-3.svg"
+                      alt="Stat Icon" style="width: 92px; height: 81px; object-fit: contain;">
+                  </div>
+                  <div class="stat-info">
+                    <div class="stat-val-huge">
+                      <span class="image-icon">6 triệu</span>
+                    </div>
+                    <div class="stat-info-lbl">Bước chân trên vùng đất dự án</div>
+                  </div>
+                </div>
+
+                <div class="stat-row-item" data-index="3">
+                  <div class="image-container">
+                    <img src="https://amigroup.com.vn/wp-content/uploads/2024/07/section-dau-an-item-4.svg"
+                      alt="Stat Icon" style="width: 92px; height: 81px; object-fit: contain;">
+                  </div>
+                  <div class="stat-info">
+                    <div class="stat-val-huge">
+                      <span class="image-icon">20+</span>
+                    </div>
+                    <div class="stat-info-lbl">Dự án trọng điểm</div>
+                  </div>
+                </div>
+
+                <div class="stat-row-item" data-index="4">
+                  <div class="image-container">
+                    <img src="https://amigroup.com.vn/wp-content/uploads/2024/07/section-dau-an-item-5.svg"
+                      alt="Stat Icon" style="width: 92px; height: 81px; object-fit: contain;">
+                  </div>
+                  <div class="stat-info">
+                    <div class="stat-val-huge">
+                      <span class="image-icon">05 văn phòng</span>
+                    </div>
+                    <div class="stat-info-lbl">Trên các tỉnh thành</div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- =============================================
+     SECTION  — Tình Bằng Hữu
+     ============================================= -->
+    <section class="tinh-bang-huu">
+      <img src="https://amigroup.com.vn/wp-content/uploads/2024/07/section-su-menh-item-1-1.webp">
+      <div class="conten-container">
+        <p class="quote">
+          "Tình bằng hữu, sự chính trực và tinh thần tự nâng tầm hun đúc nên tinh thần của một tổ chức
+          không ngừng học tập để kiến tạo giá trị."
+        </p>
+      </div>
+    </section>
+    <!-- =============================================
+     SECTION 7 — PARTNERS Marquee
+     ============================================= -->
+    <section class="leadership-section" id="leadership" aria-label="Lãnh đạo Ami&M">
+      <div class="leadership-blob-left" aria-hidden="true"></div>
+      <div class="leadership-blob-pink" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 reveal-left">
+            <p class="leadership-badge">• HỢP TÁC VỮNG BỀN</p>
+
+            <div class="leadership-quote-box">
+              <p class="leadership-quote-text">
+                Chúng tôi thực sự hứng khởi khi đồng hành cùng Ami&M bởi ở đây có một đội ngũ nhân sự không chỉ giàu kinh nghiệm trong lĩnh vực ngân hàng - tài chính mà quan trọng hơn đầy nhiệt tâm với mong muốn đóng góp vào sự phát triển chung của quá trình giáo dục định hướng thế hệ trẻ. 
+              </p>
+            </div>
+
+            <div class="leadership-info">
+              <h2 class="leadership-name">TS. Đinh Thanh Vân</h2>
+              <p class="leadership-position">Phó trưởng Khoa Ngân hàng - Tài chính, ĐH Kinh tế, GHQG Hà Nội</p>
+            </div>
+
+            <div class="team-avatars-horizontal">
+              <div class="avatar-item">
+                <img src="image/anh1.png" alt="Team Member 1" />
+              </div>
+              <div class="avatar-item">
+                <img src="image/anh2.png" alt="Team Member 2" />
+              </div>
+              <div class="avatar-item">
+                <img src="image/anh3.png" alt="Team Member 3" />
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 reveal-right">
+            <div class="leadership-photo-wrap">
+              <div class="leadership-quote-circle" aria-hidden="true">
+                <i class="fas fa-quote-left"></i>
+              </div>
+              <div class="leadership-photo">
+                <img src="https://amigroup.com.vn/wp-content/uploads/2024/07/section-hop-tac-vung-ben-item-1-1.webp" alt="TS. Đặng Thanh Vân"/>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="partner-container">
+        <div class="partner-header-shape">
+          <div class="partner-label">
+            <span class="label-dot">•</span> ĐỐI TÁC TIÊU BIỂU
+          </div>
+          <h3 class="partner-main-title">
+            ĐỒNG HÀNH CÙNG <span class="brand-name">AMI&M</span>
+          </h3>
+        </div>
+
+        <div class="partner-logos-bar">
+          <div class="logo-track">
+            <img src="https://amigroup.com.vn/wp-content/uploads/2024/09/WATG.png" alt="">
+            <img src="https://amigroup.com.vn/wp-content/uploads/2024/09/logo-faros.png" style="height:80px; width: 110px;">
+            <img src="https://amigroup.com.vn/wp-content/uploads/2024/07/section-doi-tac-tieu-bieu-item-3.png" alt="Dai Nam" style="height:80px; width: 110px;">
+            <img src="https://amigroup.com.vn/wp-content/uploads/2024/09/Logo-RMA_small.png" style="height:80px; width: 110px;">
+            <img src="https://amigroup.com.vn/wp-content/uploads/2024/09/Logo-Base.webp" style="height:70px; width: 100px;">
+            <img src="https://amigroup.com.vn/wp-content/uploads/2024/09/Logo-Cong-ty-Co-phan-Chung-khoan-Ky-Thuong.png" style="height:80px; width: 110px;">
+            <img src="https://amigroup.com.vn/wp-content/uploads/2024/09/logo-dh-quoc-gia-hn.png" style="height:80px; width: 110px;">
+            <img src="https://amigroup.com.vn/wp-content/uploads/2024/09/Logo-VNDIRECT.png" alt="">
+            <img src="https://amigroup.com.vn/wp-content/uploads/2024/09/Logo_ODDO.webp" style="height:80px; width: 110px;">
+            <img src="https://amigroup.com.vn/wp-content/uploads/2024/09/Vietcaplink.png" style="height:80px; width: 110px;">
+
+            <img src="https://amigroup.com.vn/wp-content/uploads/2024/09/WATG.png" alt="">
+            <img src="https://amigroup.com.vn/wp-content/uploads/2024/09/logo-faros.png" style="height:80px; width: 110px;">
+            <img src="https://amigroup.com.vn/wp-content/uploads/2024/07/section-doi-tac-tieu-bieu-item-3.png" alt="Dai Nam" style="height:80px; width: 110px;">
+            <img src="https://amigroup.com.vn/wp-content/uploads/2024/09/Logo-RMA_small.png" style="height:80px; width: 110px;">
+            <img src="https://amigroup.com.vn/wp-content/uploads/2024/09/Logo-Base.webp" style="height:70px; width: 100px;">
+            <img src="https://amigroup.com.vn/wp-content/uploads/2024/09/Logo-Cong-ty-Co-phan-Chung-khoan-Ky-Thuong.png" style="height:80px; width: 110px;">
+            <img src="https://amigroup.com.vn/wp-content/uploads/2024/09/logo-dh-quoc-gia-hn.png" style="height:80px; width: 110px;">
+            <img src="https://amigroup.com.vn/wp-content/uploads/2024/09/Logo-VNDIRECT.png" alt="">
+            <img src="https://amigroup.com.vn/wp-content/uploads/2024/09/Logo_ODDO.webp" style="height:80px; width: 110px;">
+            <img src="https://amigroup.com.vn/wp-content/uploads/2024/09/Vietcaplink.png" style="height:80px; width: 110px;">
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- =============================================
+     SECTION Video
+     ============================================= -->
+     <section class="video-section">
+      <div class="video-container">
+        <iframe 
+          src="https://www.youtube.com/embed/t7RSJ9rOILU?autoplay=1&mute=0&loop=1&playlist=t7RSJ9rOILU&controls=1" 
+          frameborder="0" 
+          allow="autoplay; encrypted-media" 
+          allowfullscreen>
+        </iframe>
+      </div>
+    </section>
+    <!-- =============================================
+     SECTION DANH SÁCH TIN TỨC
+     ============================================= -->
+     <section class="news-section">
+      <div class="news-wrapper p-5">
+        
+        <div class="row h-100 align-items-center px-lg-4">
+          <div class="red-circle"></div>
+          <div class="col-lg-4 text-white">
+            <div class="news-header">
+              <span class="text-uppercase fw-bold d-block mb-3" style="letter-spacing: 1px; font-size: 16px; font-family: Inter, Semi Bold;">• DANH SÁCH TIN TỨC</span>
+              <h2 class="display-4 fw-bold mb-4" style="font-family: 'Quicksand', sans-serif;">Có gì mới tại <br>Ami&M?</h2>
+              <p class="opacity-75 mb-5 fs-5">
+                Ami&M, viết tắt của Amity and More. Tình bằng hữu và hơn thế nữa chính là cái tên và cũng là sự khẳng định cho tôn chỉ mà chúng tôi luôn tâm niệm.
+              </p>
+              <a href="#" class="btn btn-outline-light rounded-pill px-5 py-3 fw-bold" >
+                Xem tất cả <i class="bi bi-arrow-right ms-2"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-8">
+            <button class="custom-nav-prev shadow-lg" id="prevBtn">
+              <i class="bi bi-chevron-left text-white fs-4"></i>
+            </button>
+              
+            <button class="custom-nav-next shadow-lg" id="nextBtn">
+              <i class="bi bi-chevron-right text-white fs-4"></i>
+            </button>
+            <div class="row g-4 flex-nowrap position-relative">
+
+              <div class="row g-4 flex-nowrap overflow-hidden" id="newsSlider" style="scroll-behavior: smooth;">
+                <div class="col-md-6">
+                  <div class="card border-0 rounded-4 overflow-hidden bg-transparent text-white">
+                    <div class="position-relative">
+                      <span class="badge-new">Nổi bật</span>
+                      <img src="image/anh4.png" class="card-img-top custom-card-img" alt="News">
+                    </div>
+                    <div class="card-body px-0 pt-4">
+                      <h4 class="card-title fw-bold">20/10 Tràn ngập tiếng cười ấm áp tại văn phòng Ami&M</h4>
+                      <p class="small opacity-50 mt-2">24/12/2023</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <div class="card border-0 rounded-4 overflow-hidden bg-transparent text-white">
+                    <div class="position-relative">
+                      <span class="badge-new">Nổi bật</span>
+                      <img src="image/anh5.png" class="card-img-top custom-card-img" alt="News">
+                    </div>
+                    <div class="card-body px-0 pt-4">
+                      <h4 class="card-title fw-bold">20/10 Tràn ngập tiếng cười ấm áp tại văn phòng Ami&M</h4>
+                      <p class="small opacity-50 mt-2">24/12/2023</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <div class="card border-0 rounded-4 overflow-hidden bg-transparent text-white">
+                    <div class="position-relative">
+                      <span class="badge-new">Nổi bật</span>
+                      <img src="image/anh6.png" class="card-img-top custom-card-img" alt="News">
+                    </div>
+                    <div class="card-body px-0 pt-4">
+                      <h4 class="card-title fw-bold">20/10 Tràn ngập tiếng cười ấm áp tại văn phòng Ami&M</h4>
+                      <p class="small opacity-50 mt-2">24/12/2023</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <div class="card border-0 rounded-4 overflow-hidden bg-transparent text-white">
+                    <div class="position-relative">
+                      <span class="badge-new">Nổi bật</span>
+                      <img src="image/anh6.png" class="card-img-top custom-card-img" alt="News">
+                    </div>
+                    <div class="card-body px-0 pt-4">
+                      <h4 class="card-title fw-bold">20/10 Tràn ngập tiếng cười ấm áp tại văn phòng Ami&M</h4>
+                      <p class="small opacity-50 mt-2">24/12/2023</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+    <!-- =============================================
+     SECTION ĐỒNG HÀNH
+     ============================================= -->
+    <section class="career-section">
+      <div class="container">
+        
+        <img src="image/anh7.png" alt="Ami&M Team" class="team-photo">
+
+        <div class="content-overlay">
+          <p class="subtitle">• ĐỒNG HÀNH TIẾN BƯỚC •</p>
+          <h1 class="title">Chào đón bạn trở thành<br><span class="highlight">Người đồng hành tiếp theo!</span></h1>
+          <p class="description">
+            Bạn thích một môi trường làm việc năng động, sáng tạo và gắn kết?<br>
+            Hãy ứng tuyển để trở thành thành viên trong gia đình Ami&M!
+          </p>
+          <a href="#" class="btn-jobs">Cơ hội việc làm &rarr;</a>
+        </div>
+
+      </div>
+    </section>
+  <!-- =============================================
+     FOOTER
+     ============================================= -->
+    <footer class="ami-footer">
+      <div class="footer-container">
+          <div class="footer-column brand-section">
+              <div class="logo-wrapper">
+                  <svg width="140" height="60" viewBox="0 0 140 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <circle cx="35" cy="15" r="2" fill="#4ade80" />
+                      <circle cx="45" cy="12" r="2.5" fill="#22d3ee" />
+                      <circle cx="56" cy="10" r="3" fill="#3b82f6" />
+                      <circle cx="67" cy="11" r="3.5" fill="#a855f7" />
+                      <circle cx="78" cy="14" r="4" fill="#ec4899" />
+                      <circle cx="90" cy="10" r="5" fill="#ef4444" />
+                      <text x="5" y="50" font-family="Arial, sans-serif" font-weight="bold" font-size="38" fill="white" letter-spacing="-1">Ami<tspan fill="#ec4899">&amp;</tspan>M</text>
+                  </svg>
+                  <p class="slogan">Creating true prosperity together</p>
+              </div>
+              
+              <div class="newsletter">
+                  <label>ĐĂNG KÝ NHẬN THÔNG TIN TỪ AMI&M</label>
+                  <div class="input-group">
+                      <input type="email" placeholder="Nhập Email của bạn">
+                      <button type="submit">Đăng ký</button>
+                  </div>
+              </div>
+          </div>
+
+          <div class="footer-column">
+              <h3>KHÁM PHÁ</h3>
+              <ul>
+                  <li><a href="#">Trang chủ</a></li>
+                  <li><a href="#">Giới thiệu</a></li>
+                  <li><a href="#">Từ điển Ami&M</a></li>
+                  <li><a href="#">Tuyển dụng</a></li>
+                  <li><a href="#">Tin tức</a></li>
+              </ul>
+          </div>
+
+          <div class="footer-column">
+              <h3>MẠNG XÃ HỘI</h3>
+              <ul>
+                  <li><a href="#">LinkedIn</a></li>
+                  <li><a href="#">Facebook</a></li>
+                  <li><a href="#">Youtube</a></li>
+              </ul>
+          </div>
+
+          <div class="footer-column contact-info">
+              <h3>LIÊN HỆ</h3>
+              <div class="contact-item">
+                  <span class="label">Địa chỉ</span>
+                  <span class="value">Số 14 phố Đỗ Hành, phường Nguyễn Du, quận Hai Bà Trưng, thành phố Hà Nội</span>
+              </div>
+              <div class="contact-item">
+                  <span class="label">Điện thoại</span>
+                  <span class="value">(+84) 243 201 2889</span>
+              </div>
+              <div class="contact-item">
+                  <span class="label">Email</span>
+                  <span class="value">info@amigroup.com.vn</span>
+              </div>
+              <div class="contact-item">
+                  <span class="label">Website</span>
+                  <span class="value">amigroup.com.vn</span>
+              </div>
+          </div>
+      </div>
+
+      <div class="footer-bottom">
+          <div class="bottom-content">
+              <span>Copyright 2024 ©Ami&M. All rights reserved.</span>
+              <span>Design by OKHUB Agency.</span>
+          </div>
+      </div>
+    </footer>
+
+  <button class="back-top" id="backTop" aria-label="Cuộn lên đầu trang">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    /* =============================================
+       JAVASCRIPT
+       ============================================= */
+
+    const nav = document.getElementById('mainNav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 60);
+      document.getElementById('backTop').classList.toggle('show', window.scrollY > 400);
+    }, { passive: true });
+
+    window.addEventListener('load', () => {
+      document.getElementById('heroBg').classList.add('active');
+      setTimeout(() => document.getElementById('heroSlogan').classList.add('visible'), 300);
+    });
+
+    const menuOverlay = document.getElementById('menuOverlay');
+    const menuOpenBtn = document.getElementById('menuOpenBtn');
+    const menuCloseBtn = document.getElementById('menuCloseBtn');
+
+    function openMenu() {
+      menuOverlay.classList.add('open');
+      document.body.style.overflow = 'hidden';
+      menuOpenBtn.setAttribute('aria-expanded', 'true');
+    }
+    function closeMenu() {
+      menuOverlay.classList.remove('open');
+      document.body.style.overflow = '';
+      menuOpenBtn.setAttribute('aria-expanded', 'false');
+    }
+    menuOpenBtn.addEventListener('click', openMenu);
+    menuCloseBtn.addEventListener('click', closeMenu);
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
+
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.lang-btn').forEach(b => { b.classList.remove('active'); b.setAttribute('aria-pressed', 'false'); });
+        btn.classList.add('active'); btn.setAttribute('aria-pressed', 'true');
+      });
+    });
+
+    document.getElementById('backTop').addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+    const heroScroll = document.getElementById('heroScroll');
+    heroScroll.addEventListener('click', () => document.getElementById('about').scrollIntoView({ behavior: 'smooth' }));
+    heroScroll.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') document.getElementById('about').scrollIntoView({ behavior: 'smooth' }); });
+
+    const revealEls = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+    const revealObs = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+          entry.target.querySelectorAll('.counter').forEach(el => {
+            if (!el.dataset.done) {
+              el.dataset.done = 1;
+              animateCounter(el, parseInt(el.dataset.to), 2000);
+            }
+          });
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+    revealEls.forEach(el => revealObs.observe(el));
+
+    function animateCounter(el, target, duration) {
+      const start = performance.now();
+      function step(now) {
+        const progress = Math.min((now - start) / duration, 1);
+        const ease = 1 - Math.pow(1 - progress, 3);
+        el.textContent = Math.floor(ease * target);
+        if (progress < 1) requestAnimationFrame(step);
+        else el.textContent = target;
+      }
+      requestAnimationFrame(step);
+    }
+
+    const missionItems = document.querySelectorAll('.mission-item');
+    let missionImg = document.getElementById('missionImg');
+    const missionList = document.getElementById('missionList');
+
+    function ensureMissionImg() {
+      missionImg = document.getElementById('missionImg');
+      if (!missionImg) {
+        const photo = document.querySelector('.mission-photo');
+        if (!photo) return null;
+        const img = document.createElement('img');
+        img.id = 'missionImg';
+        img.alt = 'Ami&M - Mang lại cuộc sống tốt đẹp hơn';
+        img.loading = 'lazy';
+        img.style.transition = 'opacity 0.25s';
+        img.onerror = function () {
+          this.style.display = 'none';
+          this.parentElement.style.background = 'linear-gradient(135deg,#1a1464,#3b5cf5)';
+        };
+        photo.appendChild(img);
+        missionImg = img;
+      } else {
+        missionImg.onerror = function () {
+          this.style.display = 'none';
+          this.parentElement.style.background = 'linear-gradient(135deg,#1a1464,#3b5cf5)';
+        };
+        missionImg.style.transition = 'opacity 0.25s';
+      }
+      return missionImg;
+    }
+
+    function normalizeImgPath(path) {
+      if (!path) return '';
+      if (/^(https?:)?\/\//.test(path) || path.startsWith('/')) return path;
+      if (path.startsWith('image/')) return path;
+      return 'image/' + path;
+    }
+
+    if (missionItems.length > 0 && missionList) {
+      ensureMissionImg();
+
+      const missionObs = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            missionItems.forEach(item => item.classList.remove('active'));
+            entry.target.classList.add('active');
+
+            let newImg = normalizeImgPath(entry.target.dataset.img);
+            if (!newImg) return;
+            missionImg.style.display = '';
+            if (!missionImg.src.endsWith(newImg)) {
+              missionImg.style.opacity = 0;
+              setTimeout(() => {
+                missionImg.src = newImg;
+                missionImg.style.opacity = 1;
+              }, 250);
+            }
+
+            const photo = document.querySelector('.mission-photo');
+            if (photo) {
+              photo.classList.remove('img-index-0','img-index-1','img-index-2','img-index-3');
+              const idx = entry.target.dataset.index || '0';
+              photo.classList.add('img-index-' + idx);
+            }
+          }
+        });
+      }, { threshold: 0.4, rootMargin: '-10% 0px -20% 0px' });
+
+      missionItems.forEach(item => missionObs.observe(item));
+
+      missionItems.forEach(item => {
+        item.style.cursor = 'pointer';
+        item.addEventListener('click', () => {
+          missionItems.forEach(i => i.classList.remove('active'));
+          item.classList.add('active');
+
+          let newImg = normalizeImgPath(item.dataset.img);
+          if (!newImg) return;
+          missionImg.style.display = '';
+          if (!missionImg.src.endsWith(newImg)) {
+            missionImg.style.opacity = 0;
+            setTimeout(() => {
+              missionImg.src = newImg;
+              missionImg.style.opacity = 1;
+            }, 250);
+          }
+
+          const photo = document.querySelector('.mission-photo');
+          if (photo) {
+            photo.classList.remove('img-index-0','img-index-1','img-index-2','img-index-3');
+            const idx = item.dataset.index || '0';
+            photo.classList.add('img-index-' + idx);
+          }
+        });
+      });
+    }
+
+    const statItems = document.querySelectorAll('.stat-row-item');
+    if (statItems.length > 0) {
+      const statObs = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            statItems.forEach(item => item.classList.remove('active'));
+            entry.target.classList.add('active');
+          }
+        });
+      }, { threshold: 0.6, rootMargin: '-10% 0px -20% 0px' });
+
+      statItems.forEach(item => statObs.observe(item));
+
+      statItems.forEach(item => {
+        item.style.cursor = 'pointer';
+        item.addEventListener('click', () => {
+          statItems.forEach(i => i.classList.remove('active'));
+          item.classList.add('active');
+        });
+      });
+    }
+
+    document.getElementById('contactForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const btn = document.getElementById('cfSubmit');
+      btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Đang gửi...';
+      btn.disabled = true;
+      setTimeout(() => {
+        btn.innerHTML = '<i class="fas fa-check"></i> Đã gửi thành công!';
+        btn.style.background = 'linear-gradient(135deg,#4caf50,#00bcd4)';
+        setTimeout(() => {
+          btn.innerHTML = 'Gửi Tin Nhắn <i class="fas fa-paper-plane"></i>';
+          btn.style.background = '';
+          btn.disabled = false;
+          this.reset();
+        }, 3500);
+      }, 1800);
+    });
+
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', function (e) {
+        const id = this.getAttribute('href');
+        if (id.length > 1) {
+          const target = document.querySelector(id);
+          if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+        }
+      });
+    });
+
+    const ecoNodes = document.querySelectorAll('.eco-node');
+    const ecoRightContent = document.getElementById('ecoRightContent');
+    const ecoSubtext = document.getElementById('ecoSubtext');
+    const ecoLabel = document.getElementById('ecoLabel');
+    const ecoTitle = document.getElementById('ecoTitle');
+    const ecoDotsClickable = document.querySelectorAll('.eco-dot-clickable');
+
+    const ecoData = [
+      {
+        subtext: "Training",
+        label: "NÂNG TẦM GIÁO DỤC",
+        title: "TIẾN TỚI MỘT HỆ SINH THÁI<br>GIÁO DỤC TRẢI NGHIỆM ĐỈNH CAO."
+      },
+      {
+        subtext: "Wealth Management",
+        label: "TƯ VẤN &amp; ĐẦU TƯ",
+        title: "KIẾN TẠO SỰ THỊNH VƯỢNG<br>ĐÍCH THỰC BỀN VỮNG."
+      },
+      {
+        subtext: "Training",
+        label: "HỖ TRỢ DOANH NGHIỆP",
+        title: "ĐỒNG HÀNH XÂY DỰNG TỔ CHỨC<br>VỮNG MẠNH TỪ GỐC."
+      },
+      {
+        subtext: "Hospitality",
+        label: "CUNG CẤP DỊCH VỤ",
+        title: "QUẢN LÝ &amp; KHAI THÁC TÀI SẢN,<br>CHUỖI CƠ SỞ LƯU TRÚ."
+      },
+      {
+        subtext: "Consulting",
+        label: "GIẢI PHÁP TOÀN DIỆN",
+        title: "CHUYÊN NGHIỆP TRONG<br>MỌI HOẠT ĐỘNG TƯ VẤN."
+      },
+      {
+        subtext: "Training",
+        label: "DỊCH VỤ CAO CẤP",
+        title: "MANG ĐẾN NHỮNG TRẢI NGHIỆM<br>XỨNG TẦM ĐẲNG CẤP."
+      }
+    ];
+
+    let currentEcoIndex = 0;
+    let ecoInterval;
+
+    function updateEcoContent(index) {
+      if (!ecoRightContent) return;
+
+      ecoRightContent.style.opacity = '0';
+
+      setTimeout(() => {
+        ecoSubtext.innerHTML = ecoData[index].subtext;
+        ecoLabel.innerHTML = ecoData[index].label;
+        ecoTitle.innerHTML = ecoData[index].title;
+
+        ecoNodes.forEach(n => n.classList.remove('active'));
+        if (ecoNodes[index]) ecoNodes[index].classList.add('active');
+
+        ecoDotsClickable.forEach((dot, dotIndex) => {
+          if (dotIndex === index) {
+            dot.style.stroke = '#fff';
+            dot.style.strokeWidth = '1px';
+            dot.setAttribute('r', parseFloat(dot.getAttribute('r')) * 1.5 || 4);
+          } else {
+            dot.style.stroke = 'none';
+            dot.setAttribute('r', [2.2, 2.5, 2.8, 3, 3.5, 4.5][dotIndex]);
+          }
+        });
+
+        ecoRightContent.style.opacity = '1';
+      }, 400); 
+    }
+    function startEcoAutoPlay() {
+      clearInterval(ecoInterval); 
+      ecoInterval = setInterval(() => {
+        currentEcoIndex = (currentEcoIndex + 1) % ecoData.length;
+        updateEcoContent(currentEcoIndex);
+      }, 4000); 
+      return ecoInterval;
+    }
+
+    const ecoSection = document.querySelector('.eco-section');
+    let ecoPaused = false;
+    function pauseEco() {
+      if (ecoInterval) { clearInterval(ecoInterval); ecoInterval = null; }
+      ecoPaused = true;
+    }
+    function resumeEco() {
+      if (!ecoPaused) return;
+      ecoPaused = false;
+      startEcoAutoPlay();
+    }
+    if (ecoSection) {
+      ecoSection.addEventListener('mouseenter', pauseEco);
+      ecoSection.addEventListener('mouseleave', resumeEco);
+    }
+
+    const statsSection = document.getElementById('stats');
+    const statsList = document.getElementById('statsList');
+    const statItemsArr = document.querySelectorAll('.stat-row-item');
+
+    if (statsSection && statsList && statItemsArr.length > 0) {
+      window.addEventListener('scroll', () => {
+        const statsSection = document.getElementById('stats');
+        const statsList = document.getElementById('statsList');
+        const items = document.querySelectorAll('.stat-row-item');
+        if (!statsSection || !statsList) return;
+
+        const rect = statsSection.getBoundingClientRect();
+        const windowHeight = window.innerHeight;
+        const sectionHeight = statsSection.offsetHeight;
+        let progress = -rect.top / (sectionHeight - windowHeight);
+        progress = Math.max(0, Math.min(1, progress));
+
+        if (rect.top <= 0) {
+          const totalMovement = statsList.scrollHeight - (windowHeight * 0.6);
+          statsList.style.transform = `translateY(-${progress * totalMovement}px)`;
+
+          const activeIndex = Math.min(Math.floor(progress * items.length), items.length - 1);
+          items.forEach((item, idx) => {
+            item.classList.toggle('active', idx === activeIndex);
+          });
+        } else {
+          statsList.style.transform = `translateY(0px)`;
+          items.forEach((item, idx) => {
+            item.classList.toggle('active', idx === 0);
+          });
+        }
+      }, { passive: true });
+    }
+
+    if (ecoNodes.length > 0) {
+      updateEcoContent(0);
+      startEcoAutoPlay();
+    }
+
+    ecoNodes.forEach((node, index) => {
+      node.addEventListener('click', () => {
+        clearInterval(ecoInterval); 
+        currentEcoIndex = index;
+        updateEcoContent(currentEcoIndex);
+        startEcoAutoPlay(); 
+      });
+    });
+
+    ecoDotsClickable.forEach((dot) => {
+      dot.style.cursor = 'pointer';
+      dot.style.transition = 'all 0.3s ease';
+      dot.addEventListener('click', function (e) {
+        let index = parseInt(this.getAttribute('data-index'));
+        clearInterval(ecoInterval);
+        currentEcoIndex = index;
+        updateEcoContent(currentEcoIndex);
+        startEcoAutoPlay();
+      });
+    });
+
+    if (ecoNodes.length > 0) {
+      updateEcoContent(0); 
+      startEcoAutoPlay(); 
+    }
+
+    const slider = document.getElementById('newsSlider');
+    const nextBtn = document.getElementById('nextBtn');
+    const prevBtn = document.getElementById('prevBtn');
+
+    function getScrollAmount() {
+      const item = slider.querySelector('.col-md-6');
+      return item ? item.offsetWidth + 24 : 300; 
+    }
+
+    nextBtn.addEventListener('click', () => {
+      const amount = getScrollAmount();
+      if (slider.scrollLeft + slider.offsetWidth >= slider.scrollWidth - 5) {
+        slider.scrollTo({ left: 0, behavior: 'smooth' }); 
+      } else {
+        slider.scrollBy({ left: amount, behavior: 'smooth' });
+      }
+    });
+
+    prevBtn.addEventListener('click', () => {
+      const amount = getScrollAmount();
+      if (slider.scrollLeft <= 5) {
+        slider.scrollTo({ left: slider.scrollWidth, behavior: 'smooth' }); 
+      } else {
+        slider.scrollBy({ left: -amount, behavior: 'smooth' });
+      }
+    });
+  </script>
+</body>
+
+</html>
